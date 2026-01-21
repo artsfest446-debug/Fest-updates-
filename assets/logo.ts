@@ -1,0 +1,1 @@
+export const LOGO_URL = 'https://gvdlimmhiqyznwljttws.supabase.co/storage/v1/object/public/Kootukett/Screenshot%202026-01-10%20114157.png';

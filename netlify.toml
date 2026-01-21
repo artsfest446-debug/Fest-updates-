@@ -1,0 +1,16 @@
+[build]
+  # This project consists of static files and doesn't have a traditional build step,
+  # so the build command is left empty.
+  command = ""
+  
+  # The "publish" directory is the root of the project, as that's where index.html is located.
+  publish = "."
+
+# This redirect rule is essential for Single Page Applications (SPAs).
+# It ensures that any direct navigation to a route (e.g., /program/prog1 or /contact)
+# is served by the main index.html file. This allows React Router to take over
+# and manage the page display on the client-side.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

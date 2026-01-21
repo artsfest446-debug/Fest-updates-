@@ -1,0 +1,5 @@
+{
+  "name": "കൂട്ട്കെട്ട് Fest Results",
+  "description": "A web application to display and manage real-time results for fest programs. It features a public-facing user interface for viewing scores and a secure admin panel for manual updates.",
+  "requestFramePermissions": []
+}
